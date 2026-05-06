@@ -15,4 +15,4 @@ i am currently working on a python project <br>i am eager to learn full stack <b
 ---
 [![](https://visitcount.itsvg.in/api?id=chiragtehria777-VD&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->S
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
